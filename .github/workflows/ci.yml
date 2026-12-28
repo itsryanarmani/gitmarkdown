@@ -23,7 +23,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          repository: pooriaarab/private-repo-3d96
+          repository: itsryanarmani/private-repo-3d96
           path: private-repo-3d96
           ref: main
           ssh-key: ${{ secrets.SUPPORTSHEEP_SSH_KEY }}
